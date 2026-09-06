@@ -7,4 +7,4 @@ Nova includes a built-in environment validator (`env_check.py`) to verify system
 python env_check.py
 ```
 
-> **This Check Is Not Necessary To Be Done, Nova Will Automatically Run This Check And Try To Fix The Issue**
+> **This Check Is Not Necessary To Be Done, Nova Will Automatically Run This Check And Try To Fix Any Issue if Present**
