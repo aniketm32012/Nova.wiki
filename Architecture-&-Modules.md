@@ -4,22 +4,22 @@ Nova operates on a modular pipeline designed to minimize dependencies and maximi
 
 * [User Voice Input]
 * │
-▼
-┌──────────┐
-│ NovaEar  │  (Chrome / Selenium STT)
-└────┬─────┘
-│ Text Stream
-▼
-┌────────────┐
-│ NovaCortex │  (Ollama Local Inference)
-└────┬───────┘
-│ Text Response
-▼
-┌────────────────┐
-│ Nova AI MODELS │  (Groq LLM Models)
-└────┬───────────┘
-│ Text Response
-▼
-┌──────────┐
-│ NovaVox  │  (edge-tts Speech Generation)
-└──────────┘
+* ▼
+* ┌──────────┐
+* │ NovaEar  │  (Chrome / Selenium STT)
+* └────┬─────┘
+* │ Text Stream
+* ▼
+* ┌────────────┐
+*│ NovaCortex │  (Ollama Local Inference)
+* └────┬───────┘
+* │ Text Response
+* ▼
+* ┌────────────────┐
+* │ Nova AI MODELS │  (Groq LLM Models)
+* └────┬───────────┘
+* │ Text Response
+* ▼
+* ┌──────────┐
+* │ NovaVox  │  (edge-tts Speech Generation)
+* └──────────┘
