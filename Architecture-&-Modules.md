@@ -2,8 +2,8 @@
 
 Nova operates on a modular pipeline designed to minimize dependencies and maximize performance on Windows machines.
 
-[User Voice Input]
-│
+* [User Voice Input]
+* │
 ▼
 ┌──────────┐
 │ NovaEar  │  (Chrome / Selenium STT)
