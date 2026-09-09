@@ -8,7 +8,6 @@
 * [[Architecture & Modules]]
 * [[Installation & Environment Setup]]
 * [[Licensing & Credits]]
-* [[NovaCortex Benchmark Results]]
 
 ---
 
